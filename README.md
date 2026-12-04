@@ -1,4 +1,5 @@
 # 🧱 Estruturas de Dados em C
+[![Testes](https://github.com/Ian-Araujo-Silva/estruturas-de-dados-c/actions/workflows/testes.yml/badge.svg)](https://github.com/Ian-Araujo-Silva/estruturas-de-dados-c/actions/workflows/testes.yml)
 
 Implementações das estruturas de dados clássicas em C puro, com testes e um programa de demonstração.
 
